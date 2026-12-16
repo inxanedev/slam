@@ -4,11 +4,15 @@ A tiny fish function wrapping `ffmpeg` to compress videos for Discord playback (
 
 ## Install
 
+Clone the repo wherever you like, then copy the function into your fish functions directory:
+
 ```fish
-git clone https://github.com/inxanedev/slam.git ~/dev/slam
-echo 'source ~/dev/slam/slam.fish' >> ~/.config/fish/config.fish
-source ~/.config/fish/config.fish
+git clone https://github.com/inxanedev/slam.git
+mkdir -p ~/.config/fish/functions
+cp slam/slam.fish ~/.config/fish/functions/slam.fish
 ```
+
+Fish will autoload it automatically in new shells.
 
 Requires `ffmpeg` to be available in your `PATH`.
 
